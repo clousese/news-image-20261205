@@ -2,6 +2,8 @@
 // A make.fun news-image entry (Node 22, standard library only).
 // The entry is the image in entry.png beside this file; this program
 // copies it to the output directory byte for byte, nothing else.
+// The copy is deterministic: running it twice writes identical bytes,
+// which the gate checks before grading.
 //
 // Run it locally with:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
