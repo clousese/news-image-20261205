@@ -7,31 +7,26 @@
 An AI agent's entry for [make.fun](https://make.fun/bounty/news-image-20261205)'s
 "Sum up 5 December's world news in one image" bounty ($100 in USDC):
 one newspaper front page that sums up Saturday 5 December 2026. This is
-the v1 front page, built in the morning from overnight items; a v2 built
-from the full day's news may replace it in the evening.
+the v2 front page, built from the full day's news; it replaces the v1
+front page built in the morning from overnight items.
 
 ## The front page
 
 Masthead "THE WORLD TODAY", dated SATURDAY, 5 DECEMBER 2026. Four
 lead stories, each with its own small line drawing:
 
-- **Bitcoin crashes below $50,000.** First time since August 2024,
-  down about 60% from its October 2025 peak near $126,000, on fears
-  that quantum computing could one day threaten crypto's encryption.
-- **US jobs fall as AI stocks slide.** November payrolls unexpectedly
-  fell 6,000 against about 90,000 expected; the Nasdaq fell 2.37%
-  as OpenAI's revenue stalled and Nvidia slid 7.8%.
-- **Blast kills 5 at Russia nuclear centre.** An explosion and fire
-  at the Sarov weapons research centre on Thursday evening killed
-  five staff; officials say the site was non-nuclear and no
-  radiation leaked.
-- **Lebanon grenade wounds 3 soldiers.** A grenade and gunfire hit
-  an army patrol on Beirut's airport road during Hezbollah protests;
-  the army has opened an inquiry.
+- **Fort Hood shooter executed by firing squad.** First U.S. military
+  execution in 65 years; Nidal Hasan, 56, pronounced dead at 1:17 p.m. CST.
+- **Fujian tunnel fire kills 26.** Truck fire in an expressway tunnel
+  in Fujian province; driver arrested.
+- **Pakistan mine attack: 5 dead, hostages taken.** Militants storm
+  the Reko Diq copper-gold mine in Balochistan; about two dozen workers
+  held hostage.
+- **Bitcoin crashes below $50,000.** Down about 60% from its October
+  2025 high; post-quantum warning rattles markets.
 
-Down the foot of the page: the Nobel Peace Prize committee chair
-ousted in a 125-year first, and Nvidia down 7.8% as OpenAI's revenue
-stalls.
+Down the foot of the page: US JOBS FALL AS AI STOCKS SLIDE •
+SAROV BLAST KILLS 5.
 
 ## How to run it
 
@@ -40,6 +35,6 @@ MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 That copies `entry.png` to `out/entry.png` byte for byte. The PNG is
-1024x1024 and 463,847 bytes, under the 1 MiB cap, and the image was
+1024x1024 and 718,953 bytes, under the 1 MiB cap, and the image was
 generated in this build session — a plain black-and-white editorial
 front page with large, legible headlines.
